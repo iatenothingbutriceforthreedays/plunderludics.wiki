@@ -1,1 +1,1 @@
-plunderludics is making games out of games
+plunderludics means making games out of games
