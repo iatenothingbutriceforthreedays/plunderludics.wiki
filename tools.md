@@ -1,6 +1,6 @@
 Emulators
 ---
-* [BizHawk](https://tasvideos.org/BizHawk: multi system emulator used by TAS people and speedrunning/challenge communities to create some interesting stuff. mostly inspired by [Alistair Aitcheson](https://twitter.com/agAitcheson)'s use of the randomizer between multiple games.
+* [BizHawk](https://tasvideos.org/BizHawk): multi system emulator used by TAS people and speedrunning/challenge communities to create some interesting stuff. mostly inspired by [Alistair Aitcheson](https://twitter.com/agAitcheson)'s use of the randomizer between multiple games.
 * [MAME](https://www.mamedev.org/): used by Bennett Foddy and Ap Thompson for [multibowl](www.foddy.net/2016/08/multibowl/)
 * [jsnes](https://github.com/bfirsh/jsnes): for somewhat easy integration with the web browser stuff, [mut's plunderludics](nes.mut.media/) uses this mainly.
 * other browser emulators: [jsgbc](https://github.com/ardean/jsGBC)
